@@ -6,24 +6,23 @@
 <div align="center">
   <img src="./assets/farm-banner.gif" alt="Pink Pasture: a pixel-art farm with a pink barn, flowers, and little animated sheep" width="100%" />
 
-  <h1>♡ Hi, I'm Amanda! ♡</h1>
+  <h1>Amanda Github</h1>
   <p>Welcome to my little farm on GitHub.</p>
-  <p><em>Growing ideas, one little project at a time.</em></p>
+  <p><em>Company Slave</em></p>
 
-  <a href="#about-me">About me</a> ·
+  <a href="#about-me">Linkedin</a> ·
   <a href="#my-toolbox">My toolbox</a> ·
   <a href="#my-projects">My projects</a> ·
-  <a href="#lets-connect">Let's connect</a>
+  <a href="#lets-connect">Mail</a>
 </div>
 
 <img src="./assets/sheep-divider.png" alt="" width="100%" />
 
 ## About me
 
-- 🌸 I'm interested in [your interests].
-- 🐑 I'm currently learning [what you're learning].
-- 💗 I love creating [things you enjoy building].
-- 🌷 My current goal is [your goal].
+- 🌸 2026 Oct ~ Now.
+- 🐑 The program developed for efficiency in office.
+- 🌷 Only for history of my work and fun.
 
 ## My toolbox
 
@@ -43,8 +42,8 @@
 <!-- Replace the example URLs below with your actual repository links. -->
 | 🌱 Little project | 🌸 What it does | ♡ Status |
 | :--- | :--- | :--- |
-| [Project one](https://github.com/YOUR-USERNAME/YOUR-PROJECT) | A short description of your project. | Growing |
-| [Project two](https://github.com/YOUR-USERNAME/YOUR-SECOND-PROJECT) | A short description of your project. | Planning |
+| [Project one](https://github.com/YOUR-USERNAME/YOUR-PROJECT) | Scheduling and Connections between Comapny ERP and Internal Database Program | Growing |
+| [Project two](https://github.com/YOUR-USERNAME/YOUR-SECOND-PROJECT) | PKL Generator from ERP with CV Function to detect item conditions (Sequence/Size/Fixed) | Planning |
 
 ## What I'm growing
 
@@ -57,8 +56,9 @@
 
 <!-- Use only the links you want to make public. -->
 <div align="center">
-  <a href="https://github.com/YOUR-USERNAME">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
+  <a href="https://github.com/amandaa0108E">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/amandacallistaa/">LinkedIn</a>
+     <a href="mailto:amanda.pan@maxim-group.com">💌 Work Email @ Maxim Label & Packaging</a>
 </div>
 
 <div align="center">
