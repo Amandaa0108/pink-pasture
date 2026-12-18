@@ -50,7 +50,6 @@
 
 <div align="center">
   <a href="https://github.com/Amandaa0108">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/amandacallistaa/">LinkedIn</a> ·
-  <a href="mailto:amanda.pan@maxim-group.com">💌 Work Email @ Maxim Label &amp; Packaging</a>
+  <a href="https://www.linkedin.com/in/amandacallistaa/">LinkedIn</a>
   <p>♡ Thanks for visiting my little pink alpaca farm! ♡</p>
 </div>
